@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE files
+.vscode/
+.idea/
+
+# Local runs & dataset temp files
+dataset/raw_extracted/
+temp_video.mp4
+temp_video_annotated.mp4
+
+# PyTorch checkpoints and weight downloads
+*.pt
+models/crop_weed_yolov8/
+
+# We DO want to commit models/best.pt once trained, but exclude intermediate ones
+# Keep reports and figures
+!reports/
+!reports/figures/
+!models/best.pt

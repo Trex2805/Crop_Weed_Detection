@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+.git/
+.gitignore
+*.zip
+*.log
+temp_video.mp4
+temp_video_annotated.mp4
+.ipynb_checkpoints/
